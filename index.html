@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Quarterly Earnings Report</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- RevealJS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/black.css" id="theme">
+
+  <!-- Code syntax highlighting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/highlight/monokai.css">
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- Title Slide -->
+      <section>
+        <h1>Quarterly Earnings Report</h1>
+        <p><small>Prepared by Technical Consultant</small></p>
+        <p><small>Email: <b>24f2007860@ds.study.iitm.ac.in</b></small></p>
+        <aside class="notes">
+          Welcome everyone. Today, I’ll be walking you through the quarterly earnings report using an interactive RevealJS presentation.
+        </aside>
+      </section>
+
+      <!-- Markdown Slide -->
+      <section data-markdown>
+        <textarea data-template>
+# Highlights (Q2 2025)
+
+- **Revenue Growth**: +12%
+- **Operating Margin**: 18%
+- **Net Profit**: $2.3B
+- **EPS (Earnings Per Share)**: $3.45
+
+---
+*These metrics indicate strong performance despite market volatility.*
+        </textarea>
+        <aside class="notes">
+          This slide demonstrates Markdown integration, showing key financial highlights concisely.
+        </aside>
+      </section>
+
+      <!-- Animated Elements with Fragments -->
+      <section>
+        <h2>Revenue Breakdown</h2>
+        <ul>
+          <li class="fragment">Retail Banking: $4.2B</li>
+          <li class="fragment">Corporate Banking: $3.1B</li>
+          <li class="fragment">Wealth Management: $2.7B</li>
+          <li class="fragment">Other Services: $0.8B</li>
+        </ul>
+        <aside class="notes">
+          Each business unit contribution appears step-by-step to keep the audience engaged.
+        </aside>
+      </section>
+
+      <!-- Code Sample with Syntax Highlighting -->
+      <section>
+        <h2>Data Extraction Script</h2>
+        <pre><code class="language-python">
+import pandas as pd
+
+# Load quarterly data
+df = pd.read_csv("earnings_q2.csv")
+
+# Calculate net profit margin
+df["net_margin"] = df["net_profit"] / df["revenue"]
+
+print(df.head())
+        </code></pre>
+        <aside class="notes">
+          Here’s a simple Python snippet showing how analysts processed quarterly data.
+        </aside>
+      </section>
+
+      <!-- Mathematical Formula -->
+      <section>
+        <h2>Key Financial Formula</h2>
+        <p>
+          $$ \text{ROE} = \frac{\text{Net Income}}{\text{Shareholder's Equity}} $$
+        </p>
+        <p>
+          Example:  
+          $$ \text{ROE} = \frac{2.3B}{18.5B} = 12.4\% $$
+        </p>
+        <aside class="notes">
+          ROE is a crucial metric for investors, showing profitability relative to equity.
+        </aside>
+      </section>
+
+      <!-- Closing Slide -->
+      <section>
+        <h2>Thank You</h2>
+        <p>Questions?</p>
+        <aside class="notes">
+          Conclude the presentation and open the floor for questions.
+        </aside>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- RevealJS Core + Plugins -->
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/markdown/markdown.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/highlight/highlight.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/math/math.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      plugins: [ RevealMarkdown, RevealHighlight, RevealMath.KaTeX ]
+    });
+  </script>
+</body>
+</html>
